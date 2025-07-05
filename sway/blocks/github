@@ -1,0 +1,16 @@
+#!/usr/bin/fish
+
+if set -q BLOCK_BUTTON
+  gio open https://github.com/notifications >/dev/null
+end
+
+set notifications (gh api notifications --paginate)
+
+set amount (echo $notifications | jq length)
+set mention (echo $notifications | jq '[.[] | select(.reason == "mention")] | length')
+
+if test $mention -gt 0
+  echo "<span foreground=\"#ca1243\"> $mention/$amount</span>"
+else if test $amount -gt 0
+  echo  $amount
+end

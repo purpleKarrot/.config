@@ -1,28 +1,37 @@
 {
   "auto_install_extensions": {
-    "neocmake": true,
+    "dockerfile": true,
     "fish": true,
     "git-firefly": true,
+    "neocmake": true,
     "sql": true,
+    "svelte": true,
     "toml": true
   },
   "buffer_font_family": "Fantasque Sans Mono",
   "buffer_font_size": 16,
+  "editor": {
+    "insertSpaces": true,
+    "tabSize": 2
+  },
   "file_types": {
     "YAML": [".clang-format", ".clang-tidy"]
   },
   "languages": {
     "CMake": {
       "format_on_save": "off"
+    },
+    "YAML": {
+      "format_on_save": "off"
     }
-  },
-  "theme": {
-    "mode": "system",
-    "light": "One Light",
-    "dark": "One Dark"
   },
   "terminal": {
     "line_height": "standard"
+  },
+  "theme": {
+    "dark": "One Dark",
+    "light": "One Light",
+    "mode": "system"
   },
   "ui_font_size": 16
 }

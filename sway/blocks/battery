@@ -6,19 +6,23 @@ if not set -q acpi[2]
 end
 
 set percent $acpi[2]
-if [ $percent -lt 20 ]
+if test $percent -lt 20
   set label 
-else if [ $percent -lt 40 ]
+else if test $percent -lt 40
   set label 
-else if [ $percent -lt 60 ]
+else if test $percent -lt 60
   set label 
-else if [ $percent -lt 80 ]
+else if test $percent -lt 100
   set label 
 end
 
-if [ $acpi[1] = "Charging" ]
+if test $percent -lt 100
+  set label $label $percent%
+end
+
+if test $acpi[1] = "Charging"
   echo "<span foreground=\"#50a14f\">$label</span>"
-else if [ $percent -lt 10 ]
+else if test $percent -lt 10
   echo "<span foreground=\"#ca1243\"></span>"
 else
   echo $label

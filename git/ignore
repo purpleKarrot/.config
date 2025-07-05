@@ -6,6 +6,7 @@ compile_commands.json
 
 # direnv
 .envrc
+.cache/clangd/
 
 # node.js
 /node_modules/

@@ -9,7 +9,7 @@ font pango:Fantasque Sans Mono, FontAwesome 12
 
 workspace_layout default
 
-focus_follows_mouse no
+focus_follows_mouse yes
 
 # Use Mouse+$mod to drag floating windows to their wanted position
 floating_modifier $mod

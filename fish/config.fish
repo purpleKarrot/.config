@@ -88,5 +88,6 @@ if status is-interactive
 end
 
 if test -z "$WAYLAND_DISPLAY" -a "$XDG_VTNR" = 1
+    set -x WLR_RENDER_NO_EXPLICIT_SYNC 1
     exec sway
 end

@@ -1,0 +1,10 @@
+#!/usr/bin/fish
+
+if set -q BLOCK_BUTTON
+  kitty --app-id='updates' --title='pacman -Syu' sudo pacman -Syu
+end
+
+set amount (checkupdates | wc -l)
+if test $amount -gt 0
+  echo  $amount
+end
