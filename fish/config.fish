@@ -46,6 +46,10 @@ if command --query cx
   cx completion fish | source
 end
 
+if command --query git-nostr
+    command git-nostr completion fish | source
+end
+
 if type --query direnv
   direnv hook fish | source
 end

@@ -7,10 +7,6 @@
 	# Amend the currently staged files to the latest commit
 	amend = commit --amend --reuse-message=HEAD
 
-	# Show cached/staged changes
-	cached = diff --cached
-	staged = diff --staged
-
 	# View the current working tree status using the short format
 	s = status -s
 
@@ -21,9 +17,15 @@
 
 	kitty = difftool --dir-diff
 	meld = difftool --dir-diff --gui
-	root = rev-parse --show-toplevel
 
+	root = rev-parse --show-toplevel
 	ref = show --no-patch --pretty=reference
+
+	announce = nostr announce
+	pr = nostr pr
+
+[core]
+    pager = delta
 
 [color]
 	ui = auto
@@ -35,6 +37,11 @@
 
 [commit]
 	gpgsign = true
+
+[delta]
+    side-by-side = true
+    navigate = true
+    line-numbers = true
 
 [diff]
 	tool = kitty
@@ -52,6 +59,11 @@
 
 [mergetool]
 	prompt = false
+
+[nostr]
+	hosting = github
+	relay = wss://nos.lol
+	relay = wss://relay.primal.net
 
 [push]
 	default = current
