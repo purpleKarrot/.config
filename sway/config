@@ -27,11 +27,11 @@ bindsym $mod+minus scratchpad show
 bindsym $mod+Return exec kitty
 
 # Application Launcher
-bindsym Mod1+space exec kitty --class=Launcher bash -c 'compgen -c | sort -u | fzf | xargs -r swaymsg -t command exec'
+bindsym Mod1+space exec rofi -show run
 for_window [class="Launcher"] floating enable, border pixel
 
 # start a browser
-bindsym $mod+Shift+Return exec xdg-open https://kagi.com
+bindsym $mod+Shift+Return exec caravel https://kagi.com
 
 # music
 bindsym $mod+m exec clerk
@@ -201,3 +201,4 @@ exec swayidle -w \
     before-sleep 'swaylock -f -i ~/.config/wallpaper.svg'
 
 exec mako
+exec /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1

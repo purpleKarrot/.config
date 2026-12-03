@@ -1,0 +1,16 @@
+[settings]
+enable-developer-extras = true
+
+[search]
+url=https://kagi.com/search?q=%s
+autosuggest=https://kagi.com/api/autosuggest?q=%s
+
+[bindings]
+Escape=stop-loading
+<Control>l=open-location
+<Control>f=find-in-page
+<Control>r=reload
+<Control><Shift>r=reload-bypass-cache
+<Control><Shift>h=go-back
+<Control><Shift>l=go-forward
+<Control><Shift>y=copy-uri
